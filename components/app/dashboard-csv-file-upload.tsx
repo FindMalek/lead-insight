@@ -84,7 +84,7 @@ export function DashboardCSVFileUpload({
           target: {
             files: [file],
           },
-        } as React.ChangeEvent<HTMLInputElement>
+        } as unknown as React.ChangeEvent<HTMLInputElement>
         handleFileChange(fakeEvent)
       }
     },

@@ -1,6 +1,7 @@
 import { useCallback, useState } from "react"
 
-import { TBatchUploadState, TLogEntry } from "@/lib/types"
+import { TLogEntry } from "@/types/dashboard"
+import { TBatchUploadState } from "@/types/enums"
 
 interface UseBatchUploadProps {
   onUploadStart?: () => void
