@@ -40,7 +40,7 @@ export function DashboardProcessingTerminal({
   const [startTime] = useState<number>(
     logs.length > 0 ? Math.min(...logs.map((log) => log.timestamp)) : Date.now()
   )
-  const [previousLogTime, setPreviousLogTime] = useState<
+  const [, setPreviousLogTime] = useState<
     Record<number, number>
   >({})
 
